@@ -1,24 +1,41 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import "./globals.css";
+import Header from "./components/header";
+import { siteConfig } from "./lib/site";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://omnisphere-enterprises.com"),
-  title: "Omnisphere Enterprises | Engineered Across Critical Sectors",
-  description:
-    "Omnisphere Enterprises unifies mining, smart agriculture, battery technology, telecom, drones, IT, mechanical engineering, and real estate into one future-facing industrial group.",
+  metadataBase: new URL(siteConfig.url),
+  title: {
+    default: `${siteConfig.name} | Engineered Across Critical Sectors`,
+    template: `%s | ${siteConfig.name}`,
+  },
+  description: siteConfig.description,
+  applicationName: siteConfig.name,
+  keywords: siteConfig.keywords,
+  alternates: {
+    canonical: "/",
+  },
   openGraph: {
-    title: "Omnisphere Enterprises",
-    description:
-      "A multi-sector enterprise building physical and digital infrastructure for the next industrial era.",
-    url: "https://omnisphere-enterprises.com",
-    siteName: "Omnisphere Enterprises",
+    title: siteConfig.name,
+    description: siteConfig.description,
+    url: siteConfig.url,
+    siteName: siteConfig.name,
     type: "website",
+    images: [
+      {
+        url: "/opengraph-image",
+        width: 1200,
+        height: 630,
+        alt: `${siteConfig.name} Open Graph image`,
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Omnisphere Enterprises",
-    description:
-      "A multi-sector enterprise building physical and digital infrastructure for the next industrial era.",
+    title: siteConfig.name,
+    description: siteConfig.description,
+    images: ["/opengraph-image"],
   },
 };
 
@@ -29,7 +46,22 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className="h-full antialiased">
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col">
+        <Header />
+        <div className="flex-1">{children}</div>
+        <footer className="border-t border-slate-300/15 bg-slate-950/65">
+          <div className="site-shell flex min-h-18 flex-col items-start justify-center gap-3 py-4 text-sm text-slate-300 md:flex-row md:items-center md:justify-between md:py-3">
+            <p>
+              {siteConfig.name} - <span className="text-slate-100">{siteConfig.tagline}</span>
+            </p>
+            <div className="flex flex-wrap gap-3 text-slate-200">
+              <Link href="/">Home</Link>
+              <Link href="/sectors">Sectors</Link>
+              <Link href="/contact">Contact</Link>
+            </div>
+          </div>
+        </footer>
+      </body>
     </html>
   );
 }
