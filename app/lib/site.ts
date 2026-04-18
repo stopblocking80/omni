@@ -8,6 +8,7 @@ export const siteConfig = {
   nav: [
     { href: "/", label: "Home" },
     { href: "/sectors", label: "Sectors" },
+    { href: "/products", label: "Products" },
     { href: "/contact", label: "Contact" },
   ],
   keywords: [

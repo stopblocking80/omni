@@ -58,6 +58,12 @@ export default function LandingContent() {
                   Explore Sectors
                 </Link>
                 <Link
+                  href="/products"
+                  className="rounded-full border border-cyan-200/35 bg-cyan-300/12 px-6 py-3 text-sm font-semibold text-cyan-100 transition hover:bg-cyan-300/20"
+                >
+                  View Products
+                </Link>
+                <Link
                   href="/contact"
                   className="rounded-full border border-slate-200/30 bg-white/5 px-6 py-3 text-sm font-semibold text-slate-100 transition hover:bg-white/10"
                 >

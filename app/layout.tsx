@@ -57,6 +57,7 @@ export default function RootLayout({
             <div className="flex flex-wrap gap-3 text-slate-200">
               <Link href="/">Home</Link>
               <Link href="/sectors">Sectors</Link>
+              <Link href="/products">Products</Link>
               <Link href="/contact">Contact</Link>
             </div>
           </div>
