@@ -105,7 +105,7 @@ export default function SectorDetailContent({ sector }: { sector: Sector }) {
               Back to sectors
             </Link>
             <Link
-              href="/contact"
+              href={`/contact?sector=${sector.slug}&type=partnership`}
               className="rounded-full bg-gradient-to-r from-cyan-300 to-cyan-200 px-5 py-2.5 text-sm font-semibold text-slate-950 transition hover:-translate-y-0.5"
             >
               Discuss this sector
