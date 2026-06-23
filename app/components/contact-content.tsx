@@ -5,6 +5,7 @@ import { useSearchParams } from "next/navigation";
 import * as Separator from "@radix-ui/react-separator";
 import { Reveal } from "./scroll-reveal";
 import { sectors } from "../lib/sectors";
+import { siteConfig } from "../lib/site";
 
 type FormState = {
   name: string;
@@ -148,14 +149,19 @@ export default function ContactContent() {
             Let&apos;s start a strategic conversation.
           </h1>
           <p className="max-w-2xl text-base leading-8 text-slate-200/90 md:text-lg">
-            Reach out to discuss partnerships, investment opportunities, and
-            cross-sector initiatives with Omnisphere Enterprises.
+            Reach us for partnership inquiries, investment discussions, or
+            operational consulting.
           </p>
           <Separator.Root className="my-6 h-px w-full max-w-xl bg-slate-300/20" decorative />
-          <div className="space-y-3 text-slate-200">
-            <p>General inquiries: hello@omnisphere-enterprises.com</p>
-            <p>Partnerships: partnerships@omnisphere-enterprises.com</p>
-            <p>Operations: operations@omnisphere-enterprises.com</p>
+          <div className="space-y-1">
+            <p className="mb-2 text-xs font-semibold uppercase tracking-[0.18em] text-cyan-100/80">
+              Registered Office
+            </p>
+            <p className="text-slate-200">{siteConfig.legalName}</p>
+            <p className="text-slate-200">{siteConfig.address.full}</p>
+            <p className="text-sm text-slate-400/80">
+              Wyoming LLC · File #{siteConfig.fileNumber}
+            </p>
           </div>
 
           {/* Sector Quick Links */}
