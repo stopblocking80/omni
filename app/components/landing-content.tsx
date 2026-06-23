@@ -5,6 +5,7 @@ import * as Separator from "@radix-ui/react-separator";
 import { sectors } from "../lib/sectors";
 import { siteConfig } from "../lib/site";
 import { FadeIn, Reveal } from "./scroll-reveal";
+import { HeroGeometric } from "@/components/ui/shape-landing-hero";
 
 const highlights = [
   { value: "08", label: "Core sectors integrated under one enterprise system." },
@@ -31,6 +32,11 @@ const strategyCards = [
 export default function LandingContent() {
   return (
     <main className="relative overflow-hidden">
+      <HeroGeometric
+        badge="Omnisphere Enterprises LLC"
+        title1="Enterprise Precision"
+        title2="At Global Scale"
+      />
       <section className="grid-overlay relative pb-8 pt-8 md:pb-12 md:pt-10">
         <div className="pointer-events-none absolute inset-0">
           <div className="floating-dot left-[8%] top-[16%] h-3 w-3 bg-cyan-200/70" />

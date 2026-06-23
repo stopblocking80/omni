@@ -32,7 +32,7 @@ export default function AboutContent() {
   return (
     <main className="section-pad grid-overlay relative overflow-hidden">
       <div className="site-shell relative z-10">
-        <FadeIn delay={0.05} className="mb-10 space-y-2">
+        <FadeIn delay={0.05} className="mb-14 space-y-3">
           <p className="text-xs font-semibold uppercase tracking-[0.2em] text-cyan-100/90">
             About
           </p>
@@ -41,7 +41,7 @@ export default function AboutContent() {
           </h1>
         </FadeIn>
 
-        <div className="grid gap-8 lg:grid-cols-[1.1fr_0.9fr]">
+        <div className="grid gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:gap-14">
           <Reveal className="space-y-6">
             <p className="text-base leading-8 text-slate-200/90 md:text-lg">
               {siteConfig.legalName} is a Wyoming-incorporated enterprise group with
@@ -61,11 +61,11 @@ export default function AboutContent() {
               {companyFacts.map((fact, i) => (
                 <div
                   key={fact.label}
-                  className={`flex flex-col gap-0.5 px-5 py-3.5 sm:flex-row sm:items-baseline sm:gap-4 ${
+                  className={`flex flex-col gap-1 px-5 py-4 sm:flex-row sm:items-baseline sm:gap-6 ${
                     i < companyFacts.length - 1 ? "border-b border-slate-300/15" : ""
                   }`}
                 >
-                  <span className="w-[180px] shrink-0 text-xs font-semibold uppercase tracking-[0.14em] text-cyan-100/70">
+                  <span className="w-[190px] shrink-0 text-xs font-semibold uppercase tracking-[0.14em] text-cyan-100/70">
                     {fact.label}
                   </span>
                   <span className="text-sm text-slate-200">{fact.value}</span>
@@ -74,22 +74,22 @@ export default function AboutContent() {
             </div>
           </Reveal>
 
-          <div className="space-y-5">
-            <Reveal delay={0.06} className="glass-card p-6">
+          <div className="space-y-6">
+            <Reveal delay={0.06} className="glass-card p-7">
               <p className="text-xs font-semibold uppercase tracking-[0.2em] text-cyan-100/90">
                 Leadership
               </p>
-              <div className="mt-5">
+              <div className="mt-6">
                 <div className="flex h-14 w-14 items-center justify-center rounded-full border border-cyan-200/30 bg-cyan-300/10 font-mono text-lg font-semibold text-cyan-100">
                   {founderInitials}
                 </div>
-                <h2 className="mt-3 text-xl font-semibold text-white">
+                <h2 className="mt-4 text-xl font-semibold text-white">
                   {siteConfig.founder}
                 </h2>
                 <p className="mt-1 text-sm font-medium text-cyan-100/80">
                   Founder &amp; Principal
                 </p>
-                <p className="mt-3 text-sm leading-7 text-slate-300/90">
+                <p className="mt-4 text-sm leading-7 text-slate-300/90">
                   Organizer and principal of {siteConfig.legalName}, overseeing the
                   strategic direction of the enterprise group across all{" "}
                   {sectors.length} operating sectors, with primary focus on
@@ -98,11 +98,11 @@ export default function AboutContent() {
               </div>
             </Reveal>
 
-            <Reveal delay={0.1} className="glass-card p-6">
+            <Reveal delay={0.1} className="glass-card p-7">
               <p className="text-xs font-semibold uppercase tracking-[0.2em] text-cyan-100/90">
                 Enterprise Structure
               </p>
-              <ul className="mt-4 space-y-2.5">
+              <ul className="mt-5 space-y-3">
                 {[
                   "US-incorporated Wyoming LLC",
                   "Cross-border operational governance",
@@ -112,7 +112,7 @@ export default function AboutContent() {
                 ].map((point) => (
                   <li
                     key={point}
-                    className="flex items-start gap-2.5 text-sm text-slate-300/90"
+                    className="flex items-start gap-3 text-sm text-slate-300/90"
                   >
                     <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-cyan-400/70" />
                     {point}
@@ -123,14 +123,14 @@ export default function AboutContent() {
           </div>
         </div>
 
-        <Reveal delay={0.12} className="mt-10">
-          <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+        <Reveal delay={0.12} className="mt-14">
+          <div className="grid grid-cols-2 gap-4 sm:grid-cols-4">
             {credibilityStats.map((stat) => (
-              <div key={stat.label} className="glass-card p-4 text-center">
+              <div key={stat.label} className="glass-card p-5 text-center">
                 <p className="font-mono text-2xl font-semibold text-white">
                   {stat.value}
                 </p>
-                <p className="mt-1 text-xs text-slate-300/80">{stat.label}</p>
+                <p className="mt-1.5 text-xs text-slate-300/80">{stat.label}</p>
               </div>
             ))}
           </div>
