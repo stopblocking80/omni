@@ -61,12 +61,23 @@ function ProductCard({ product }: { product: Product }) {
           ))}
         </ul>
 
-        <a
-          href={`/contact?type=services&sector=${encodeURIComponent(product.category)}`}
-          className="mt-5 block w-full rounded-full border border-cyan-200/35 bg-cyan-300/12 px-6 py-3 text-center text-sm font-semibold uppercase tracking-[0.12em] text-cyan-100 transition hover:bg-cyan-300/20"
-        >
-          Enquire
-        </a>
+        {product.externalUrl ? (
+          <a
+            href={product.externalUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-5 block w-full rounded-full border border-slate-200/30 bg-white/5 px-6 py-3 text-center text-sm font-semibold uppercase tracking-[0.12em] text-slate-200 transition hover:bg-white/10"
+          >
+            Visit Site ↗
+          </a>
+        ) : (
+          <a
+            href={`/contact?type=services&sector=${encodeURIComponent(product.category)}`}
+            className="mt-5 block w-full rounded-full border border-cyan-200/35 bg-cyan-300/12 px-6 py-3 text-center text-sm font-semibold uppercase tracking-[0.12em] text-cyan-100 transition hover:bg-cyan-300/20"
+          >
+            Enquire
+          </a>
+        )}
       </div>
     </motion.article>
   );

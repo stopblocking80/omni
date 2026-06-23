@@ -6,11 +6,10 @@ export interface Product {
   category: string;
   features: string[];
   badge?: string;
+  externalUrl?: string;
 }
 
-// This is the source of truth for all products.
-// All UI to display products should pull from this array.
-// IDs passed to the checkout session should be the same as IDs from this array.
+// Source of truth for all products. All UI should pull from this array.
 export const PRODUCTS: Product[] = [
   {
     id: "iot-sensor-kit",
@@ -97,6 +96,54 @@ export const PRODUCTS: Product[] = [
       "Material testing",
       "Engineering report",
     ],
+  },
+  {
+    id: "mason-ready-mix",
+    name: "Mason Ready Mix",
+    description:
+      "South India's largest supplier of quartzite silica sand serving the glass, foundry, construction chemicals, water filtration, and oil & gas industries.",
+    priceInCents: 0,
+    category: "Mining",
+    features: [
+      "Quartzite silica sand",
+      "Glass & foundry grade",
+      "Oil & gas and water filtration supply",
+      "Bulk industrial volumes",
+    ],
+    badge: "Partner",
+    externalUrl: "https://www.masonreadymix.com/",
+  },
+  {
+    id: "mestri-construction",
+    name: "Mestri",
+    description:
+      "Hyderabad-based manufacturer of high-performance construction dry-mix materials including tile adhesives, block jointing mortar, and ready-mix plaster.",
+    priceInCents: 0,
+    category: "Mechanical Engineering",
+    features: [
+      "Tile adhesives",
+      "Block jointing mortar",
+      "Ready-mix plaster",
+      "ISO-compliant formulations",
+    ],
+    badge: "Partner",
+    externalUrl: "https://www.mestri.co.in/",
+  },
+  {
+    id: "freshly-farmed",
+    name: "Freshly Farmed",
+    description:
+      "Farm-to-table marketplace offering California-sourced organic dry fruits, Indian mangoes, and soap nut personal care products from sustainable agricultural operations.",
+    priceInCents: 0,
+    category: "Smart Agriculture",
+    features: [
+      "Organic California dry fruits",
+      "Indian mangoes & tropical produce",
+      "Soap nut personal care",
+      "Sustainably farmed sourcing",
+    ],
+    badge: "Partner",
+    externalUrl: "https://freshlyfarmed.us/",
   },
 ];
 
