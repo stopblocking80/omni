@@ -10,6 +10,7 @@ const highlights = [
   { value: "08", label: "Core sectors integrated under one enterprise system." },
   { value: "24/7", label: "Industrial and digital operations mindset." },
   { value: "01", label: "Unified strategy with long-horizon discipline." },
+  { value: "2025", label: "Year of incorporation, Wyoming LLC." },
 ];
 
 const strategyCards = [
@@ -124,7 +125,7 @@ export default function LandingContent() {
               <Reveal
                 key={sector.slug}
                 delay={0.06 * index}
-                className="glass-card p-4"
+                className={`glass-card p-4${sector.slug === "mining" ? " [border-left:2px_solid_rgba(34,211,238,0.5)]" : ""}`}
               >
                 <p className="text-xs font-semibold uppercase tracking-[0.16em] text-cyan-100/90">
                   {String(index + 1).padStart(2, "0")}
@@ -133,6 +134,25 @@ export default function LandingContent() {
                 <p className="mt-1.5 text-sm leading-[1.65] text-slate-300/95">{sector.summary}</p>
               </Reveal>
             ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="py-0">
+        <div className="site-shell">
+          <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2 border-y border-slate-300/15 py-4 text-xs font-semibold uppercase tracking-[0.18em] text-cyan-100/70">
+            {(["Wyoming LLC", "Est. March 2025", "8 Integrated Sectors", "Mining-Led Portfolio"] as const).map(
+              (item, i, arr) => (
+                <span key={item} className="flex items-center gap-5">
+                  {item}
+                  {i < arr.length - 1 && (
+                    <span className="text-slate-600" aria-hidden="true">
+                      ·
+                    </span>
+                  )}
+                </span>
+              )
+            )}
           </div>
         </div>
       </section>
