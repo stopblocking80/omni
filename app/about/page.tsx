@@ -3,7 +3,7 @@ import AboutContent from "../components/about-content";
 import { siteConfig } from "../lib/site";
 
 export const metadata: Metadata = {
-  title: "About",
+  title: { absolute: "About Omnisphere Enterprises" },
   description: `${siteConfig.legalName} is a Wyoming-incorporated enterprise group led by ${siteConfig.founder}, with mining operations in India and a diversified portfolio across 8 integrated sectors.`,
   alternates: {
     canonical: "/about",
