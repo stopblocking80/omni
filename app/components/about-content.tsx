@@ -10,9 +10,7 @@ const companyFacts = [
   { label: "Jurisdiction", value: "Wyoming, United States" },
   { label: "File Number", value: siteConfig.fileNumber },
   { label: "Incorporated", value: "March 13, 2025" },
-  { label: "Filing Status", value: "Active" },
   { label: "Registered Address", value: siteConfig.address.full },
-  { label: "Primary Operations", value: "Mining — India" },
 ];
 
 const credibilityStats = [
