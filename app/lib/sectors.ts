@@ -13,20 +13,23 @@ export const sectors: Sector[] = [
     slug: "mining",
     name: "Mining",
     summary:
-      "Strategic extraction programs supported by modern operations, disciplined planning, and long-term resource development.",
-    focus: ["Resource development", "Operational resilience", "Supply alignment"],
+      "US-incorporated mining enterprise with active extraction programs in India, combining cross-border resource development, operational governance, and long-term supply strategy.",
+    focus: ["India-based extraction", "Operational resilience", "Cross-border governance"],
     overview:
-      "Omnisphere's mining strategy combines geological intelligence, site logistics, and operational governance to deliver stable production under changing market and regulatory conditions.",
+      "Omnisphere's mining division operates cross-border resource extraction programs from a US enterprise base, with active operations in India. Our approach combines geological intelligence, site logistics, and disciplined operational governance to deliver stable production under evolving market and regulatory conditions in one of the world's most resource-rich jurisdictions.",
     capabilities: [
-      "Remote monitoring for extraction zones and asset performance",
-      "Integrated planning for reserves, transport, and processing",
+      "Cross-border mining operations under US enterprise governance",
+      "Remote monitoring for extraction zones and asset performance in India",
+      "Integrated planning for reserves, transport, and processing across international corridors",
       "Safety-first operational systems with predictive maintenance",
-      "Supply-chain continuity planning for high-dependency corridors",
+      "Regulatory compliance across Indian mining jurisdictions",
+      "Supply-chain continuity planning for high-dependency extraction corridors",
     ],
     outcomes: [
       "Improved site uptime through proactive operational controls",
-      "Reduced disruption risk in extraction-to-delivery cycles",
+      "Reduced disruption risk in cross-border extraction-to-delivery cycles",
       "Long-horizon reserve planning aligned to enterprise demand",
+      "Structured US-India operational governance for investor confidence",
     ],
   },
   {
