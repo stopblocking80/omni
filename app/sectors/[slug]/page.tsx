@@ -25,7 +25,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   return {
     title: sector.name,
-    description: sector.summary,
+    description: sector.overview,
     alternates: {
       canonical: `/sectors/${sector.slug}`,
     },

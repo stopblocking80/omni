@@ -1,10 +1,11 @@
+import { Metadata } from "next";
 import { Suspense } from "react";
 import ContactContent from "../components/contact-content";
 
-export const metadata = {
+export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Contact Omnisphere Enterprises for partnerships, business inquiries, and enterprise collaboration opportunities.",
+    "Reach Omnisphere Enterprises LLC for partnership inquiries, investment discussions, or operational consulting. Registered in Cheyenne, Wyoming.",
   alternates: {
     canonical: "/contact",
   },

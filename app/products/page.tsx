@@ -2,9 +2,12 @@ import { Metadata } from "next";
 import ProductsContent from "../components/products-content";
 
 export const metadata: Metadata = {
-  title: "Products",
+  title: "Products & Services",
   description:
-    "Explore our range of enterprise products and services designed to support industrial operations, digital transformation, and strategic growth across sectors.",
+    "Industrial products and services from Omnisphere Enterprises LLC — IoT sensor kits, drone inspection, battery storage modules, network assessments, and enterprise IT consulting.",
+  alternates: {
+    canonical: "/products",
+  },
 };
 
 export default function ProductsPage() {
